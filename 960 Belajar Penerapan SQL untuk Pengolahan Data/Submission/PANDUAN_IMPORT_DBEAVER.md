@@ -1,6 +1,6 @@
 # Panduan Import CSV melalui DBeaver
 
-Gunakan PostgreSQL dan DBeaver untuk memuat ketujuh CSV Fastsend. Simpan file di folder `data/` dan pertahankan isinya sebagaimana tersedia di paket. Untuk aturan cleaning, angka kontrol core, dan ketentuan penilaian, lihat [instruksi Submission Akhir](https://docs.google.com/document/d/1ZqGW_80YNvsc2rLcsLauJMv73OY87GcKRW2Qt4zV6m8/edit?tab=t.k8cp1s2wk98e).
+Gunakan PostgreSQL dan DBeaver untuk memuat ketujuh CSV Fastsend. Simpan file di folder `data/` dan pertahankan isinya sebagaimana tersedia di paket. Untuk aturan cleaning, angka kontrol core, dan ketentuan penilaian, lihat instruksi Submission Akhir.
 
 ## 1. Siapkan database dan tabel staging
 

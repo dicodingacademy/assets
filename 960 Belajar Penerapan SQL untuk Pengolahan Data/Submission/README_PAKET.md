@@ -1,6 +1,6 @@
 # Paket Awal Submission Fastsend
 
-Paket ini berisi tujuh CSV mentah, starter SQL untuk membuat tabel staging, data dictionary, dan panduan impor. Baca [instruksi Submission Akhir](https://docs.google.com/document/d/1ZqGW_80YNvsc2rLcsLauJMv73OY87GcKRW2Qt4zV6m8/edit?tab=t.k8cp1s2wk98e) untuk melihat ketentuan pengerjaan dan penilaian.
+Paket ini berisi tujuh CSV mentah, starter SQL untuk membuat tabel staging, data dictionary, dan panduan impor. Baca instruksi Submission Akhir.
 
 ## Isi paket
 
