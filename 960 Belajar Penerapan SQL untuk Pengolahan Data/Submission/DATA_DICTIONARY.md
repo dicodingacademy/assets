@@ -4,7 +4,7 @@ Dataset Fastsend terdiri dari tujuh CSV mentah di folder `data/`. Saat impor, se
 
 Tipe data dan aturan di bawah berlaku untuk tabel `core` setelah cleaning. Kolom yang ditandai **wajib** harus memiliki nilai di `core`. Jika kolom **boleh kosong**, nilai yang tidak tersedia dapat disimpan sebagai SQL `NULL` sesuai aturan kolom tersebut.
 
-Lihat [instruksi Submission Akhir di Tab 2](https://docs.google.com/document/d/1ZqGW_80YNvsc2rLcsLauJMv73OY87GcKRW2Qt4zV6m8/edit?tab=t.k8cp1s2wk98e) untuk urutan cleaning, aturan pemilihan duplikat, angka kontrol, dan spesifikasi query analitik.
+Lihat instruksi Submission Akhir untuk urutan cleaning, aturan pemilihan duplikat, angka kontrol, dan spesifikasi query analitik.
 
 ## `customers.csv`
 
