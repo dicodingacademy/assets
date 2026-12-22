@@ -1,23 +1,28 @@
 # Paket Awal Submission Fastsend
 
-Paket ini berisi dataset mentah, starter tabel staging, data dictionary, dan panduan import. Baca [instruksi Submission Akhir Kelas SQL Lanjutan](https://docs.google.com/document/d/1ZqGW_80YNvsc2rLcsLauJMv73OY87GcKRW2Qt4zV6m8/edit) untuk ketentuan pengerjaan dan penilaian.
+Paket ini berisi tujuh CSV mentah, starter SQL untuk membuat tabel staging, data dictionary, dan panduan impor. Baca [instruksi Submission Akhir](https://docs.google.com/document/d/1ZqGW_80YNvsc2rLcsLauJMv73OY87GcKRW2Qt4zV6m8/edit?tab=t.k8cp1s2wk98e) untuk melihat ketentuan pengerjaan dan penilaian.
 
 ## Isi paket
 
-- `data/`: tujuh CSV mentah. Jangan mengubah isinya.
-- `starter/02_load.sql`: buat tabel staging melalui BAGIAN A dan periksa jumlah hasil import melalui BAGIAN B.
-- `DATA_DICTIONARY.md`: acuan kolom, tipe data, domain nilai, dan hubungan antartabel.
-- `PANDUAN_IMPORT_DBEAVER.md`: langkah import CSV melalui DBeaver.
+- `data/` berisi tujuh CSV mentah. Gunakan berkas tersebut tanpa mengubah isinya.
+- `starter/load.sql` berisi **Bagian A** untuk membuat tujuh tabel staging dan **Bagian B** untuk memeriksa jumlah baris setelah impor. Salin file ini sebagai `sql/02_load.sql` di folder submission kamu.
+- `DATA_DICTIONARY.md` menjelaskan kolom, tipe data, nilai yang diperbolehkan, dan hubungan antartabel.
+- `PANDUAN_IMPORT_DBEAVER.md` menjelaskan pengaturan dan langkah impor CSV melalui DBeaver.
 
 ## Langkah awal
 
 1. Baca instruksi submission dan data dictionary.
-2. Buat database PostgreSQL kosong untuk proyek ini.
-3. Rancang ERD dan tulis `01_schema.sql`.
-4. Jalankan BAGIAN A pada starter `02_load.sql`, lalu impor seluruh CSV ke staging melalui DBeaver sesuai panduan.
-5. Jalankan BAGIAN B untuk memeriksa jumlah baris mentah.
-6. Kerjakan cleaning, pemeriksaan integritas, dan query analitik sesuai target capaianmu.
+2. Buat database PostgreSQL kosong khusus untuk proyek Fastsend, lalu hubungkan DBeaver ke database tersebut.
+3. Rancang ERD dan tulis `sql/01_schema.sql`. Jalankan script itu melalui SQL Editor DBeaver.
+4. Salin `starter/load.sql` sebagai `sql/02_load.sql` di folder submission kamu. Jalankan **Bagian A** untuk membuat tujuh tabel `staging`, lalu refresh Database Navigator dan pastikan ketujuh tabel tersedia.
+5. Impor setiap CSV dari folder `data/` ke tabel staging yang sesuai melalui fitur **Import Data** di DBeaver. Ikuti pengaturan dan pemetaan kolom di `PANDUAN_IMPORT_DBEAVER.md`. Impor setiap CSV sekali ke tabel yang kosong dan pertahankan urutan baris sumber. PostgreSQL akan mengisi `raw_row_no` secara otomatis, jadi lewati kolom tersebut saat memetakan kolom CSV.
+6. Setelah ketujuh CSV selesai diimpor, lakukan commit jika koneksi menggunakan manual commit. Jalankan **Bagian B** pada `sql/02_load.sql` dan cocokkan jumlah baris setiap tabel staging dengan angka kontrol.
+7. Setelah jumlah baris staging sesuai, jalankan `sql/03_cleaning.sql`, lalu `sql/04_integrity_checks.sql`. Setelah pemeriksaan selesai, jalankan query analitik sesuai target Kriteria 3.
 
-Kamu perlu membuat sendiri ERD, `01_schema.sql`, `03_cleaning.sql`, `04_integrity_checks.sql`, berkas query analitik, dan `README.md` submission. Jika menargetkan Advanced pada Kriteria 5, buat juga berkas optimisasi dan bukti `EXPLAIN ANALYZE` sesuai instruksi submission.
+## Berkas yang dikumpulkan
 
-Kumpulkan hasil akhir dengan struktur ZIP dan nama berkas yang ditetapkan dalam dokumen submission. Jangan sertakan paket kunci jawaban atau mengubah tujuh CSV mentah.
+Buat ERD, `sql/01_schema.sql`, `sql/03_cleaning.sql`, `sql/04_integrity_checks.sql`, berkas query analitik sesuai target Kriteria 3, dan `README.md` submission. Sertakan juga salinan starter sebagai `sql/02_load.sql` serta ketujuh CSV mentah di folder `data/`.
+
+Jika menargetkan **Advanced pada Kriteria 5**, sertakan `sql/05_optimization.sql` serta bukti `EXPLAIN ANALYZE` sebelum dan sesudah optimisasi sesuai instruksi submission.
+
+Kumpulkan hasil akhir dalam satu ZIP. Ikuti struktur folder dan nama berkas yang ditetapkan di Tab 2. Jangan sertakan paket kunci jawaban atau mengubah ketujuh CSV mentah.
