@@ -1,0 +1,281 @@
+complaint_id,order_id,complaint_created_at,complaint_category,complaint_status,resolved_at,resolution_note
+CMP-000001,ORD-002190,2026-06-22 04:05:28,late_delivery,OPEN,,-
+CMP-000002,ORD-000750,2026-03-13 10:24:45,late_delivery,RESOLVED,2026-03-13 23:24:45,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000003,ORD-000901,2026-03-17 14:34:32,late_delivery,CLOSED,2026-03-20 03:34:32,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000004,ORD-001417,2026-04-23 09:01:56,late_delivery,RESOLVED,2026-04-23 16:01:56,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000005,ORD-001899,2026-05-08 05:29:19,other,INVESTIGATING,,N/A
+CMP-000006,ORD-001297,2026-04-27 00:24:52,lost_item,OPEN,,unknown
+CMP-000007,ORD-001759,2026-06-04 18:19:58,courier_service,RESOLVED,2026-06-08 18:19:58,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000008,ORD-000923,2026-03-22 14:30:26,late_delivery,INVESTIGATING,,-
+CMP-000009,ORD-001575,2026-05-18 12:44:00,lost_item,OPEN,,N/A
+CMP-000010,ORD-001175,2026-04-16 17:26:39,courier_service,RESOLVED,2026-04-18 19:26:39,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000011,ORD-001354,2026-04-26 19:53:37,damaged_item,investigating,,unknown
+CMP-000012,ORD-000573,2026-03-09 05:34:36,lost_item,resolved,2026-03-12 14:34:36,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000013,ORD-000163,2026-02-02 07:12:41,late_delivery,investigating,,-
+CMP-000014,ORD-001387,2026-04-06 12:22:40,damaged_item,investigating,,N/A
+CMP-000015,ORD-002029,2026-07-03 15:40:51,late_delivery,open,,unknown
+CMP-000016,ORD-001484,2026-04-28 05:34:05,late_delivery,resolved,2026-04-29 23:34:05,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000017,ORD-001168,2026-04-18 02:58:29,lost_item,resolved,2026-04-21 19:58:29,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000018,ORD-002307,2026-06-13 11:34:55,courier_service,open,,-
+CMP-000019,ORD-001587,2026-05-26 07:30:12,late_delivery,closed,2026-05-27 22:30:12,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000020,ORD-002256,2026-07-07 09:19:05,late_delivery,resolved,2026-07-07 13:19:05,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000021,ORD-002190,2026-06-20 03:05:28,late_delivery,open,,N/A
+CMP-000022,ORD-000750,2026-03-15 12:24:45,courier_service,closed,2026-03-19 00:24:45,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000023,ORD-000901,2026-03-20 00:34:32,courier_service,closed,2026-03-22 04:34:32,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000024,ORD-001417,2026-04-26 16:01:56,late_delivery,resolved,2026-04-28 01:01:56,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000025,ORD-001899,2026-05-05 22:29:19,late_delivery,investigating,,unknown
+CMP-000026,ORD-001297,2026-04-30 14:24:52,damaged_item,investigating,,-
+CMP-000027,ORD-001759,2026-06-07 05:19:58,late_delivery,open,,N/A
+CMP-000028,ORD-000923,2026-03-17 22:30:26,damaged_item,closed,2026-03-20 12:30:26,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000029,ORD-001575,2026-05-17 10:44:00,lost_item,investigating,,unknown
+CMP-000030,ORD-001175,2026-04-15 12:26:39,courier_service,investigating,,-
+CMP-000031,ORD-001354,2026-05-03 12:53:37,damaged_item,open,,N/A
+CMP-000032,ORD-000573,2026-03-02 21:34:36,other,open,,unknown
+CMP-000033,ORD-000163,2026-02-03 07:12:41,damaged_item,resolved,2026-02-06 04:12:41,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000034,ORD-001387,2026-04-07 02:22:40,damaged_item,closed,2026-04-07 09:22:40,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000035,ORD-002029,2026-06-26 02:40:51,late_delivery,closed,2026-06-28 15:40:51,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000036,ORD-001484,2026-04-25 02:34:05,other,investigating,,-
+CMP-000037,ORD-001168,2026-04-19 02:58:29,late_delivery,resolved,2026-04-19 21:58:29,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000038,ORD-002307,2026-06-10 14:34:55,late_delivery,investigating,,N/A
+CMP-000039,ORD-001587,2026-05-25 11:30:12,late_delivery,open,,
+CMP-000040,ORD-002256,2026-07-04 16:19:05,courier_service,resolved,2026-07-06 04:19:05,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000041,ORD-001585,2026-06-05 12:52:04,lost_item,open,,
+CMP-000042,ORD-002043,2026-06-14 10:21:01,late_delivery,resolved,2026-06-15 18:21:01,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000043,ORD-000742,2026-03-23 12:53:13,late_delivery,resolved,2026-03-25 20:53:13,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000044,ORD-000266,2026-01-10 13:38:57,courier_service,resolved,2026-01-14 02:38:57,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000045,ORD-000307,2026-01-24 12:42:16,lost_item,investigating,,
+CMP-000046,ORD-001803,2026-05-14 06:11:01,damaged_item,resolved,2026-05-16 13:11:01,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000047,ORD-002032,2026-07-06 07:36:28,damaged_item,open,,
+CMP-000048,ORD-002204,2026-06-11 03:26:49,lost_item,closed,2026-06-11 10:26:49,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000049,ORD-000526,2026-02-15 08:06:26,other,resolved,2026-02-16 14:06:26,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000050,ORD-000852,2026-04-05 01:22:32,late_delivery,closed,2026-04-08 18:22:32,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000051,ORD-001929,2026-05-15 09:51:23,late_delivery,open,,
+CMP-000052,ORD-001412,2026-04-10 07:12:28,lost_item,closed,2026-04-13 15:12:28,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000053,ORD-001738,2026-06-02 10:52:29,late_delivery,resolved,2026-06-02 19:52:29,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000054,ORD-001368,2026-04-24 19:39:07,late_delivery,resolved,2026-04-28 18:39:07,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000055,ORD-000775,2026-03-26 20:09:31,damaged_item,resolved,2026-03-28 14:09:31,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000056,ORD-000237,2026-02-01 20:40:04,late_delivery,resolved,2026-02-05 00:40:04,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000057,ORD-000156,2026-01-19 03:31:31,courier_service,investigating,,
+CMP-000058,ORD-001997,2026-06-11 00:18:40,late_delivery,resolved,2026-06-14 03:18:40,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000059,ORD-001428,2026-05-03 04:47:21,late_delivery,open,,
+CMP-000060,ORD-001796,2026-05-22 14:05:20,lost_item,investigating,,
+CMP-000061,ORD-002101,2026-07-06 02:39:19,lost_item,resolved,2026-07-07 16:39:19,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000062,ORD-001598,2026-05-02 12:04:31,damaged_item,closed,2026-05-05 13:04:31,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000063,ORD-000898,2026-03-11 23:34:31,late_delivery,resolved,2026-03-14 21:34:31,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000064,ORD-001079,2026-03-05 22:45:18,late_delivery,investigating,,
+CMP-000065,ORD-001681,2026-05-16 11:07:15,late_delivery,open,,
+CMP-000066,ORD-000184,2026-01-31 14:18:34,late_delivery,resolved,2026-02-01 06:18:34,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000067,ORD-000175,2026-01-04 12:04:30,damaged_item,resolved,2026-01-04 20:04:30,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000068,ORD-001661,2026-05-08 17:24:16,other,resolved,2026-05-10 05:24:16,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000069,ORD-002147,2026-06-27 02:36:43,other,closed,2026-06-28 15:36:43,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000070,ORD-002022,2026-06-17 04:53:18,damaged_item,closed,2026-06-19 08:53:18,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000071,ORD-000772,2026-03-23 13:20:26,courier_service,closed,2026-03-27 02:20:26,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000072,ORD-001824,2026-05-14 01:58:27,late_delivery,open,,
+CMP-000073,ORD-002116,2026-06-18 06:01:41,other,resolved,2026-06-18 20:01:41,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000074,ORD-000676,2026-02-17 02:04:19,late_delivery,resolved,2026-02-19 04:04:19,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000075,ORD-000439,2026-03-01 01:28:00,lost_item,open,,
+CMP-000076,ORD-001575,2026-05-18 05:44:00,late_delivery,resolved,2026-05-21 16:44:00,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000077,ORD-000689,2026-02-15 21:47:00,damaged_item,open,,
+CMP-000078,ORD-000153,2026-01-08 14:21:59,courier_service,open,,
+CMP-000079,ORD-000046,2026-01-25 12:04:53,damaged_item,resolved,2026-01-27 19:04:53,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000080,ORD-002276,2026-06-11 22:52:51,lost_item,investigating,,
+CMP-000081,ORD-000833,2026-03-31 20:53:36,damaged_item,resolved,2026-04-02 11:53:36,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000082,ORD-000262,2026-01-13 16:32:08,other,open,,
+CMP-000083,ORD-000927,2026-04-06 02:22:33,lost_item,open,,
+CMP-000084,ORD-002025,2026-06-14 05:10:34,damaged_item,closed,2026-06-17 05:10:34,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000085,ORD-001690,2026-05-15 00:26:07,late_delivery,resolved,2026-05-15 08:26:07,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000086,ORD-002200,2026-07-06 07:26:15,late_delivery,resolved,2026-07-08 23:26:15,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000087,ORD-000586,2026-02-28 16:57:00,other,closed,2026-03-04 04:57:00,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000088,ORD-002204,2026-06-13 15:26:49,lost_item,investigating,,
+CMP-000089,ORD-001278,2026-04-28 06:56:33,late_delivery,resolved,2026-05-01 23:56:33,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000090,ORD-000280,2026-01-24 06:02:49,damaged_item,resolved,2026-01-28 03:02:49,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000091,ORD-000067,2026-01-09 06:30:17,courier_service,resolved,2026-01-11 17:30:17,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000092,ORD-002204,2026-06-09 23:26:49,lost_item,resolved,2026-06-13 17:26:49,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000093,ORD-001417,2026-04-22 00:01:56,late_delivery,resolved,2026-04-24 10:01:56,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000094,ORD-002200,2026-07-04 00:26:15,courier_service,resolved,2026-07-06 20:26:15,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000095,ORD-000844,2026-03-30 06:40:18,courier_service,resolved,2026-04-03 02:40:18,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000096,ORD-000794,2026-04-03 18:06:44,damaged_item,investigating,,
+CMP-000097,ORD-000862,2026-03-28 01:37:20,late_delivery,investigating,,
+CMP-000098,ORD-001903,2026-05-12 07:43:29,damaged_item,open,,
+CMP-000099,ORD-001681,2026-05-21 01:07:15,late_delivery,closed,2026-05-23 19:07:15,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000100,ORD-001651,2026-05-28 03:24:53,damaged_item,open,,
+CMP-000101,ORD-000962,2026-03-10 03:45:45,damaged_item,closed,2026-03-13 13:45:45,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000102,ORD-001310,2026-04-13 04:14:24,late_delivery,open,,
+CMP-000103,ORD-002124,2026-06-07 01:51:13,lost_item,resolved,2026-06-08 17:51:13,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000104,ORD-000065,2026-02-06 09:53:20,late_delivery,resolved,2026-02-06 14:53:20,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000105,ORD-000962,2026-03-09 01:45:45,late_delivery,closed,2026-03-10 01:45:45,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000106,ORD-001160,2026-05-01 22:24:18,late_delivery,resolved,2026-05-05 15:24:18,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000107,ORD-000407,2026-02-10 18:08:21,late_delivery,investigating,,
+CMP-000108,ORD-000845,2026-03-24 04:15:58,late_delivery,investigating,,
+CMP-000109,ORD-001378,2026-04-28 13:04:47,damaged_item,investigating,,
+CMP-000110,ORD-000210,2026-02-05 03:17:44,late_delivery,resolved,2026-02-06 15:17:44,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000111,ORD-001569,2026-05-29 05:13:24,damaged_item,resolved,2026-06-01 21:13:24,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000112,ORD-000242,2026-01-12 01:11:43,late_delivery,resolved,2026-01-14 07:11:43,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000113,ORD-002043,2026-06-14 14:21:01,late_delivery,closed,2026-06-18 14:21:01,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000114,ORD-002301,2026-06-23 22:50:13,courier_service,investigating,,
+CMP-000115,ORD-002039,2026-06-18 22:20:53,damaged_item,closed,2026-06-22 12:20:53,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000116,ORD-002310,2026-06-29 21:24:23,courier_service,open,,
+CMP-000117,ORD-000944,2026-03-29 21:22:59,damaged_item,open,,
+CMP-000118,ORD-001412,2026-04-10 21:12:28,lost_item,investigating,,
+CMP-000119,ORD-002311,2026-07-03 01:17:15,late_delivery,resolved,2026-07-04 03:17:15,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000120,ORD-000363,2026-02-28 11:39:45,damaged_item,resolved,2026-03-02 15:39:45,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000121,ORD-000862,2026-04-01 17:37:20,other,resolved,2026-04-03 23:37:20,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000122,ORD-000236,2026-01-12 08:39:18,other,resolved,2026-01-15 03:39:18,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000123,ORD-002310,2026-06-23 23:24:23,late_delivery,open,,
+CMP-000124,ORD-001764,2026-05-09 15:28:36,late_delivery,closed,2026-05-10 16:28:36,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000125,ORD-001436,2026-04-14 16:41:39,damaged_item,resolved,2026-04-14 19:41:39,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000126,ORD-000139,2026-01-17 01:53:15,late_delivery,closed,2026-01-18 19:53:15,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000127,ORD-001915,2026-05-11 01:45:32,late_delivery,resolved,2026-05-13 10:45:32,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000128,ORD-002050,2026-06-16 19:36:12,damaged_item,resolved,2026-06-20 15:36:12,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000129,ORD-001572,2026-05-12 04:02:59,courier_service,resolved,2026-05-12 15:02:59,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000130,ORD-001822,2026-05-23 15:30:04,late_delivery,investigating,,
+CMP-000131,ORD-001765,2026-05-24 03:30:48,late_delivery,resolved,2026-05-25 15:30:48,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000132,ORD-000446,2026-02-08 17:50:23,late_delivery,resolved,2026-02-12 14:50:23,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000133,ORD-000065,2026-02-04 16:53:20,late_delivery,investigating,,
+CMP-000134,ORD-000518,2026-02-18 15:54:17,late_delivery,open,,
+CMP-000135,ORD-000461,2026-02-25 04:40:33,late_delivery,resolved,2026-02-28 14:40:33,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000136,ORD-000858,2026-03-26 20:52:50,courier_service,resolved,2026-03-28 17:52:50,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000137,ORD-000009,2026-01-24 12:06:51,late_delivery,investigating,,
+CMP-000138,ORD-001918,2026-05-10 20:37:24,late_delivery,resolved,2026-05-11 13:37:24,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000139,ORD-002045,2026-06-11 08:59:39,late_delivery,open,,
+CMP-000140,ORD-001681,2026-05-20 01:07:15,late_delivery,resolved,2026-05-23 20:07:15,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000141,ORD-001206,2026-05-02 22:57:52,late_delivery,closed,2026-05-03 06:57:52,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000142,ORD-000539,2026-03-03 23:50:45,damaged_item,open,,
+CMP-000143,ORD-002192,2026-06-06 09:09:04,late_delivery,open,,
+CMP-000144,ORD-000045,2026-01-21 14:39:02,damaged_item,resolved,2026-01-24 22:39:02,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000145,ORD-001397,2026-04-22 16:24:02,courier_service,closed,2026-04-26 11:24:02,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000146,ORD-001910,2026-05-30 01:47:41,lost_item,closed,2026-05-30 12:47:41,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000147,ORD-001585,2026-06-04 05:52:04,lost_item,open,,
+CMP-000148,ORD-001451,2026-04-04 00:09:13,other,open,,
+CMP-000149,ORD-000442,2026-02-06 12:01:21,late_delivery,closed,2026-02-09 22:01:21,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000150,ORD-001673,2026-05-22 05:48:08,late_delivery,closed,2026-05-24 03:48:08,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000151,ORD-000776,2026-03-17 08:34:19,courier_service,open,,
+CMP-000152,ORD-002081,2026-06-23 06:38:50,courier_service,resolved,2026-06-26 15:38:50,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000153,ORD-001673,2026-05-25 06:48:08,late_delivery,resolved,2026-05-25 09:48:08,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000154,ORD-001673,2026-05-30 06:48:08,late_delivery,investigating,,
+CMP-000155,ORD-001231,2026-04-29 07:39:16,late_delivery,closed,2026-04-30 01:39:16,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000156,ORD-001933,2026-05-18 02:04:00,courier_service,closed,2026-05-18 08:04:00,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000157,ORD-001854,2026-05-13 20:10:02,courier_service,investigating,,
+CMP-000158,ORD-000915,2026-03-09 04:04:25,damaged_item,open,,
+CMP-000159,ORD-000284,2026-02-03 15:22:27,courier_service,resolved,2026-02-07 03:22:27,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000160,ORD-002291,2026-06-09 02:56:45,damaged_item,open,,
+CMP-000161,ORD-001461,2026-04-08 23:05:42,late_delivery,resolved,2026-04-10 10:05:42,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000162,ORD-001741,2026-05-20 17:29:01,damaged_item,closed,2026-05-24 05:29:01,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000163,ORD-002136,2026-06-10 20:08:17,late_delivery,resolved,2026-06-12 06:08:17,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000164,ORD-001713,2026-05-17 22:36:45,late_delivery,closed,2026-05-19 06:36:45,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000165,ORD-000261,2026-01-17 09:03:22,courier_service,investigating,,
+CMP-000166,ORD-002018,2026-07-03 22:47:43,late_delivery,open,,
+CMP-000167,ORD-000893,2026-04-03 23:40:29,late_delivery,resolved,2026-04-05 22:40:29,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000168,ORD-000327,2026-02-03 19:01:47,late_delivery,investigating,,
+CMP-000169,ORD-001001,2026-03-08 00:14:03,damaged_item,resolved,2026-03-09 01:14:03,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000170,ORD-001728,2026-05-18 11:43:06,late_delivery,resolved,2026-05-22 10:43:06,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000171,ORD-000131,2026-01-16 17:48:01,damaged_item,resolved,2026-01-19 00:48:01,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000172,ORD-002218,2026-06-14 22:15:11,courier_service,resolved,2026-06-17 14:15:11,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000173,ORD-001881,2026-05-12 11:22:45,courier_service,resolved,2026-05-15 11:22:45,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000174,ORD-000446,2026-02-07 21:50:23,late_delivery,resolved,2026-02-10 00:50:23,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000175,ORD-002302,2026-06-12 08:39:49,late_delivery,resolved,2026-06-15 22:39:49,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000176,ORD-000564,2026-03-02 19:14:27,late_delivery,resolved,2026-03-05 04:14:27,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000177,ORD-000044,2026-01-19 01:22:38,damaged_item,open,,
+CMP-000178,ORD-000801,2026-03-22 05:23:29,damaged_item,open,,
+CMP-000179,ORD-002257,2026-07-08 22:50:55,courier_service,resolved,2026-07-09 19:50:55,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000180,ORD-001380,2026-04-23 09:25:15,other,open,,
+CMP-000181,ORD-001644,2026-06-03 10:18:47,damaged_item,resolved,2026-06-05 06:18:47,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000182,ORD-002306,2026-06-20 23:32:01,late_delivery,resolved,2026-06-22 02:32:01,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000183,ORD-000613,2026-02-28 00:24:47,lost_item,resolved,2026-03-03 18:24:47,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000184,ORD-001685,2026-05-10 23:50:27,damaged_item,closed,2026-05-14 16:50:27,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000185,ORD-002124,2026-06-08 18:51:13,lost_item,closed,2026-06-12 12:51:13,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000186,ORD-001492,2026-04-22 10:49:35,damaged_item,closed,2026-04-26 02:49:35,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000187,ORD-000811,2026-03-06 16:08:10,courier_service,resolved,2026-03-09 15:08:10,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000188,ORD-002323,2026-06-08 19:55:14,damaged_item,resolved,2026-06-09 18:55:14,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000189,ORD-001233,2026-04-24 17:09:24,late_delivery,resolved,2026-04-25 01:09:24,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000190,ORD-001671,2026-05-30 22:56:30,late_delivery,open,,
+CMP-000191,ORD-000004,2026-01-29 14:33:31,damaged_item,open,,
+CMP-000192,ORD-000785,2026-04-06 08:46:35,courier_service,investigating,,
+CMP-000193,ORD-001585,2026-05-30 03:52:04,lost_item,investigating,,
+CMP-000194,ORD-002310,2026-06-28 07:24:23,late_delivery,resolved,2026-06-30 18:24:23,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000195,ORD-000074,2026-01-21 05:26:27,damaged_item,resolved,2026-01-23 13:26:27,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000196,ORD-000930,2026-03-21 15:30:46,courier_service,investigating,,
+CMP-000197,ORD-001164,2026-04-18 00:41:06,courier_service,open,,
+CMP-000198,ORD-002061,2026-06-29 00:10:38,damaged_item,resolved,2026-06-29 12:10:38,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000199,ORD-001764,2026-05-14 13:28:36,late_delivery,resolved,2026-05-17 12:28:36,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000200,ORD-002026,2026-06-11 12:26:06,late_delivery,resolved,2026-06-14 01:26:06,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000201,ORD-002177,2026-06-24 15:48:02,other,open,,
+CMP-000202,ORD-000199,2026-01-07 12:02:45,damaged_item,investigating,,
+CMP-000203,ORD-001031,2026-03-29 14:51:52,courier_service,resolved,2026-04-01 12:51:52,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000204,ORD-000938,2026-03-09 17:54:29,late_delivery,closed,2026-03-10 01:54:29,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000205,ORD-000703,2026-02-22 06:09:00,damaged_item,investigating,,
+CMP-000206,ORD-001197,2026-04-17 02:06:53,courier_service,investigating,,
+CMP-000207,ORD-000015,2026-01-18 05:43:49,courier_service,investigating,,
+CMP-000208,ORD-001284,2026-05-07 08:16:34,late_delivery,closed,2026-05-07 21:16:34,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000209,ORD-000362,2026-02-08 10:14:41,courier_service,resolved,2026-02-08 21:14:41,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000210,ORD-000927,2026-04-02 12:22:33,lost_item,resolved,2026-04-03 00:22:33,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000211,ORD-000930,2026-03-29 20:30:46,late_delivery,investigating,,
+CMP-000212,ORD-000927,2026-03-31 04:22:33,lost_item,resolved,2026-03-31 10:22:33,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000213,ORD-001590,2026-05-17 03:56:44,late_delivery,resolved,2026-05-21 03:56:44,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000214,ORD-000671,2026-02-24 18:59:48,late_delivery,investigating,,
+CMP-000215,ORD-001308,2026-04-13 00:31:45,late_delivery,resolved,2026-04-16 11:31:45,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000216,ORD-002352,2026-06-13 13:10:34,damaged_item,resolved,2026-06-15 18:10:34,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000217,ORD-000959,2026-04-08 17:55:46,other,resolved,2026-04-11 20:55:46,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000218,ORD-001332,2026-04-10 20:02:02,late_delivery,resolved,2026-04-11 23:02:02,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000219,ORD-001412,2026-04-09 21:12:28,lost_item,closed,2026-04-11 15:12:28,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000220,ORD-000397,2026-02-11 12:18:53,late_delivery,resolved,2026-02-11 22:18:53,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000221,ORD-000472,2026-02-15 03:19:13,damaged_item,resolved,2026-02-15 21:19:13,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000222,ORD-002136,2026-06-08 18:08:17,late_delivery,open,,
+CMP-000223,ORD-002061,2026-07-03 07:10:38,other,resolved,2026-07-05 18:10:38,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000224,ORD-001910,2026-05-31 18:47:41,lost_item,resolved,2026-06-01 17:47:41,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000225,ORD-001780,2026-05-22 00:48:13,late_delivery,resolved,2026-05-24 03:48:13,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000226,ORD-001907,2026-05-16 11:01:20,courier_service,resolved,2026-05-18 09:01:20,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000227,ORD-000533,2026-02-16 13:15:44,late_delivery,resolved,2026-02-18 21:15:44,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000228,ORD-001368,2026-04-23 05:39:07,late_delivery,investigating,,
+CMP-000229,ORD-002124,2026-06-06 15:51:13,lost_item,resolved,2026-06-09 13:51:13,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000230,ORD-000743,2026-03-18 16:59:00,damaged_item,investigating,,
+CMP-000231,ORD-000127,2026-02-05 13:50:35,courier_service,resolved,2026-02-07 08:50:35,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000232,ORD-001776,2026-05-26 14:17:19,damaged_item,resolved,2026-05-27 09:17:19,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000233,ORD-000543,2026-03-07 13:08:17,late_delivery,closed,2026-03-08 19:08:17,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000234,ORD-001472,2026-04-16 21:30:06,courier_service,resolved,2026-04-18 06:30:06,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000235,ORD-000090,2026-01-08 08:58:28,courier_service,closed,2026-01-10 11:58:28,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000236,ORD-000991,2026-03-06 13:47:16,courier_service,resolved,2026-03-10 04:47:16,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000237,ORD-000579,2026-02-05 19:59:39,late_delivery,resolved,2026-02-06 04:59:39,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000238,ORD-000901,2026-03-21 08:34:32,late_delivery,resolved,2026-03-24 19:34:32,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000239,ORD-000908,2026-03-29 20:20:53,damaged_item,investigating,,
+CMP-000240,ORD-002141,2026-06-27 07:44:41,damaged_item,resolved,2026-06-30 10:44:41,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000241,ORD-002337,2026-06-12 12:16:57,late_delivery,closed,2026-06-14 20:16:57,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000242,ORD-000930,2026-03-28 22:30:46,late_delivery,resolved,2026-04-01 01:30:46,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000243,ORD-001393,2026-05-07 05:44:30,damaged_item,investigating,,
+CMP-000244,ORD-002286,2026-06-21 14:40:16,courier_service,open,,
+CMP-000245,ORD-001752,2026-05-19 07:38:36,courier_service,open,,
+CMP-000246,ORD-002101,2026-06-28 14:39:19,lost_item,open,,
+CMP-000247,ORD-002296,2026-06-07 23:54:20,courier_service,investigating,,
+CMP-000248,ORD-000882,2026-03-07 20:19:47,late_delivery,resolved,2026-03-09 08:19:47,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000249,ORD-000377,2026-02-26 08:26:48,damaged_item,resolved,2026-02-26 21:26:48,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000250,ORD-002338,2026-06-18 11:22:14,other,closed,2026-06-19 13:22:14,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000251,ORD-000238,2026-01-04 05:58:14,late_delivery,resolved,2026-01-06 14:58:14,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000252,ORD-001664,2026-05-26 12:48:10,late_delivery,open,,
+CMP-000253,ORD-002149,2026-06-16 13:37:24,courier_service,closed,2026-06-17 20:37:24,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000254,ORD-000676,2026-02-20 07:04:19,other,resolved,2026-02-20 15:04:19,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000255,ORD-001494,2026-05-03 17:36:25,late_delivery,resolved,2026-05-06 23:36:25,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000256,ORD-001910,2026-06-01 09:47:41,lost_item,closed,2026-06-05 09:47:41,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000257,ORD-001749,2026-06-03 01:25:58,late_delivery,open,,
+CMP-000258,ORD-000030,2026-01-14 06:44:34,other,closed,2026-01-14 14:44:34,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000259,ORD-000522,2026-02-20 12:35:35,other,resolved,2026-02-21 20:35:35,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000260,ORD-002283,2026-06-12 03:26:35,late_delivery,resolved,2026-06-13 05:26:35,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000201,ORD-002177,2026-06-24 15:48:02,other,open,,
+CMP-000202,ORD-000199,2026-01-07 12:02:45,damaged_item,investigating,,
+CMP-000203,ORD-001031,2026-03-29 14:51:52,courier_service,resolved,2026-04-01 12:51:52,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000204,ORD-000938,2026-03-09 17:54:29,late_delivery,closed,2026-03-10 01:54:29,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000205,ORD-000703,2026-02-22 06:09:00,damaged_item,investigating,,
+CMP-000206,ORD-001197,2026-04-17 02:06:53,courier_service,investigating,,
+CMP-000207,ORD-000015,2026-01-18 05:43:49,courier_service,investigating,,
+CMP-000208,ORD-001284,2026-05-07 08:16:34,late_delivery,closed,2026-05-07 21:16:34,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000201,ORD-002177,2026-06-24 11:48:02,other,open,,
+CMP-000202,ORD-000199,2026-01-07 08:02:45,damaged_item,investigating,,
+CMP-000203,ORD-001031,2026-03-29 10:51:52,courier_service,resolved,2026-04-01 12:51:52,Kasus ditangani sesuai prosedur Fastsend.
+CMP-000204,ORD-000938,2026-03-09 13:54:29,late_delivery,closed,2026-03-10 01:54:29,Kasus ditangani sesuai prosedur Fastsend.
+CMP-X00001,ORD-001354,2026-05-03 12:53:37,damaged_item,done_plus,,N/A
+CMP-X00002,ORD-000573,2026-03-02 21:34:36,other,done_plus,,unknown
+CMP-X00003,ORD-800000,2026-07-06 02:39:19,lost_item,resolved,2026-07-07 16:39:19,Kasus ditangani sesuai prosedur Fastsend.
+CMP-X00004,ORD-800001,2026-05-02 12:04:31,damaged_item,closed,2026-05-05 13:04:31,Kasus ditangani sesuai prosedur Fastsend.
+CMP-X00005,ORD-800002,2026-03-11 23:34:31,late_delivery,resolved,2026-03-14 21:34:31,Kasus ditangani sesuai prosedur Fastsend.
+CMP-X00006,ORD-000962,2026-03-10 03:45:45,damaged_item,closed,2026-03-10 01:45:45,Kasus ditangani sesuai prosedur Fastsend.
+CMP-X00007,ORD-001310,2026-04-13 04:14:24,late_delivery,open,2026-04-13 02:14:24,
+CMP-X00008,ORD-002124,2026-06-07 01:51:13,lost_item,resolved,2026-06-06 23:51:13,Kasus ditangani sesuai prosedur Fastsend.
